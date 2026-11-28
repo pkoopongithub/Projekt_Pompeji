@@ -1,9 +1,8 @@
 ---
 author: Paul Koop
 lang: de
-subtitle: Zwei sp├ñte Romane Don DeLillos, zwei Filme von Jaco Van
-  Dormael und ein Film, den es so nie gegeben hat
-title: Drei Filme Zwei B├╝cher
+subtitle: Kosmos Geschichte Inkarnation Sakrament Vollendung
+title: Inverse Christologie nach der Evolution
 ---
 
 - [Vorwort der
